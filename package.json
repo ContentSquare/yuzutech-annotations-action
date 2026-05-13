@@ -28,7 +28,7 @@
   },
   "homepage": "https://github.com/yuzutech/annotations-action#readme",
   "dependencies": {
-    "@actions/core": "~3.0",
+    "@actions/core": "~3.0.1",
     "@actions/github": "~9.0"
   },
   "devDependencies": {
